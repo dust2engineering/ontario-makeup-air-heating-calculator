@@ -1,0 +1,11 @@
+{
+  "formula": "Sensible heat (BTU/h) = 1.08 x CFM x deltaT (degF) at standard air density",
+  "gas_input": "input BTU/h = output / efficiency",
+  "electric": "kW = BTU/h / 3412",
+  "winter_design_temperatures_c_jan_2_5pct_sb1": {
+    "Brampton": -19,
+    "Bradford": -23,
+    "Bracebridge": -26
+  },
+  "note": "Toronto-area winter design temperatures are roughly -18 to -20 C (January 2.5%, SB-1). Always confirm the SB-1 value for the project municipality."
+}
